@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+6636379a682fe0b2d61aca982df088f1ebc8b45af36e1f3929e82ce1ae3276b0  sc_virtualization_recommended_win_lin_v1.0.0.zip
+755d40aff8a3fd5c27be06098fd4b0ee5bce4c0cdf19144fcaf73ce184565226  install_virtualization_recommended.ps1
